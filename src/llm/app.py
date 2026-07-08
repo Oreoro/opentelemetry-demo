@@ -14,6 +14,8 @@ import logging
 from openfeature import api
 from openfeature.contrib.provider.flagd import FlagdProvider
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.logger.setLevel(logging.INFO)
 
