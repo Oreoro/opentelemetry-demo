@@ -14,6 +14,8 @@ from opentelemetry.instrumentation.httpx import HTTPXClientInstrumentor
 from src.agents.agents import Agent
 from traceloop.sdk import Traceloop
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO)
 
 load_dotenv()
