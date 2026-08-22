@@ -16,6 +16,8 @@ from opentelemetry.sdk.trace import TracerProvider
 from opentelemetry.sdk.trace.export import BatchSpanProcessor
 from src.chat_interface.chat_interface import ChatAgentUI, get_chat_ui_config
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO)
 
 load_dotenv()

@@ -12,7 +12,6 @@
 .project
 .settings
 .vs/
-.vscode
 
 # AI Agents
 .claude/
@@ -57,3 +56,4 @@ src/frontend/cypress/screenshots
 src/shipping/target/
 
 !src/currency/build
+config.bat
